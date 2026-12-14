@@ -50,9 +50,6 @@ O projeto resultou em três imagens hiper-realistas e um vídeo narrativo de apr
 
 [▶️ Assistir ou baixar o vídeo](https://raw.githubusercontent.com/lucasat2/lab-natty-or-not/main/video/natty-or-not-ai.mp4)
 
-### 🎙️ Narração
-
-[🔊 Ouvir narração gerada por IA](audio/narracao-natty-or-not.mp3)
 
 ## 💭 Reflexão
 
