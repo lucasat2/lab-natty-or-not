@@ -1,51 +1,73 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
-
-## 🚀 Introdução
-
-> Woooow! Look at this 👀
-
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
-
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
-
-### Objetivos
-
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
-
-### Template
-
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+# 💪 Natty or Not AI — O Julgamento da Inteligência Artificial
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+
+Projeto desenvolvido para o desafio Natural ou Fake Natty? Como Vencer na Era das IAs Generativas, da DIO.
+
+O projeto explora o potencial das inteligências artificiais generativas na criação de conteúdos hiper-realistas inspirados no universo do fisiculturismo.
+
+Foi criado um personagem fictício chamado Lucas Moreira, apresentado em duas versões com diferentes volumes musculares, desafiando o público a identificar qual seria natural.
+
+A grande revelação é que ambas as versões foram geradas por inteligência artificial.
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+
+- [ChatGPT](https://chatgpt.com/) — Criação do conceito, prompts, imagens, roteiro e documentação.
+- [TTSMaker](https://ttsmaker.com/br) — Geração da narração por inteligência artificial.
+- [CapCut Online](https://www.capcut.com/) — Edição audiovisual, textos, animações e trilha sonora.
+- [GitHub](https://github.com/) — Documentação e publicação do projeto.
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+
+1. Definição do conceito e da identidade visual do projeto.
+2. Criação do personagem fictício Lucas Moreira.
+3. Geração da versão com físico de aparência natural.
+4. Geração da versão com maior volume muscular.
+5. Refinamento das imagens para melhorar o realismo e as proporções corporais.
+6. Criação da arte comparativa.
+7. Desenvolvimento do roteiro do vídeo.
+8. Geração da narração utilizando o TTSMaker.
+9. Edição e sincronização dos elementos no CapCut Online.
+10. Exportação do vídeo e documentação do projeto.
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
-```
+O projeto resultou em três imagens hiper-realistas e um vídeo narrativo de aproximadamente 30 segundos.
 
-### Exemplos e Insigths
+### 🟢 Versão Natural
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
+![Lucas Natural](imagens/lucas-versao-natural.png)
 
-## Links Interessantes
+### 🔴 Versão Not Natural
 
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
+![Lucas Not Natural](imagens/lucas-versao-not-natural.png)
 
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+### ⚔️ Arte Comparativa
+
+![Natural ou Not](imagens/arte-comparativa.png)
+
+### 🎬 Vídeo Final
+
+[▶️ Assistir ao vídeo](video/natty-or-not-ai.mp4)
+
+### 🎙️ Narração
+
+[🔊 Ouvir narração gerada por IA](audio/narracao-natty-or-not.mp3)
+
+## 💭 Reflexão
+
+Este desafio proporcionou uma experiência prática com diferentes ferramentas de inteligência artificial generativa.
+
+Um dos principais desafios foi manter a identidade visual do personagem e alcançar proporções corporais convincentes. A primeira versão do físico mais musculoso apresentou exageros, exigindo uma revisão dos prompts e uma nova geração da imagem.
+
+Essa experiência demonstrou a importância da engenharia de prompts, do pensamento crítico e da intervenção humana na produção de conteúdos com inteligência artificial.
+
+Também permitiu compreender como conteúdos artificiais podem influenciar nossa percepção da realidade.
+
+Todos os personagens apresentados são fictícios. A aparência física não permite determinar o uso de anabolizantes.
+
+---
+
+Desenvolvido para o desafio de projeto da DIO.
+
+**#LabDIONattyOrNot #IAGenerativa #InteligenciaArtificial**
